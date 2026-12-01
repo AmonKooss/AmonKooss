@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Amon Kuss
 
-<!--
-**AmonKooss/AmonKooss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student | Data & Automation**
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student at UTFPR, Brazil, interested in data analysis, software development and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently improving my technical skills through practical projects and looking for my first internship opportunity.
+
+---
+
+### Technologies & Tools
+
+[![My Skills](https://skillicons.dev/icons?i=python,java,c,postgres,sqlite,git,github,html,css,js,arduino&perline=11)](https://skillicons.dev)
+
+### Currently Learning
+
+- Data Analysis with Python
+- SQL and Database Management
+- Data Visualization
+
+### Areas of Interest
+
+- Data Engineering & Analytics
+- Software Development
+- Embedded Systems & Automation
+
+### Featured Projects
+
+- [CNC Plotter](https://github.com/AmonKooss/CNC-Plotter-Drawing-Machine)
+- [Job Tracker CLI](https://github.com/AmonKooss/job-tracker-cli)
+- [Butterworth Filter Analysis](https://github.com/AmonKooss/FiltrosPassivosButterworth)
+
+---
+
+*Always trying to improve!*
