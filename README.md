@@ -4,7 +4,7 @@
 
 I'm a Computer Engineering student at the Federal University of Technology – Paraná (UTFPR), Brazil, interested in cybersecurity, software development, computer systems, and embedded technologies.
 
-Currently building my foundations E in cybersecurity through hands-on labs, technical studies, and practical projects, while exploring both offensive and defensive security.
+Currently building my foundations in cybersecurity through hands-on labs, technical studies, and practical projects, while exploring both offensive and defensive security.
 
 My long-term interests include **Security Engineering, Embedded Systems Security, and Industrial/OT Security**.
 
